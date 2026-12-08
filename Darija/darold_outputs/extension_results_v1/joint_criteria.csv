@@ -1,0 +1,10 @@
+left,right,flip_reduction,native_preservation,joint_nominal_criterion
+repeat_ce,paired_ce,True,False,False
+repeat_ce,half_fixed_ce,True,True,True
+half_fixed_ce,half_resampled_ce,True,False,False
+half_resampled_ce,paired_ce,True,False,False
+paired_ce,paired_kl,False,True,False
+paired_ce,paired_nce,False,True,False
+paired_ce,paired_kl_nce,False,True,False
+paired_kl,paired_kl_nce,True,True,True
+paired_nce,paired_kl_nce,True,True,True

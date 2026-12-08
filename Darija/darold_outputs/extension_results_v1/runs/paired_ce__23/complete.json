@@ -1,0 +1,16 @@
+{
+  "condition": "paired_ce",
+  "config_sha256": "c9d78fbfd9f0c3ccab6c184915cb6075680cc3b6252fa9d31cc3f72d4c4e2b8a",
+  "data_sha256": "b064892e0dd1611369e9f771fb803ff029c5fa095155bb709bf88c155634b917",
+  "epochs": 3,
+  "files_sha256": {
+    "losses.csv": "51bc5c33b0f527b4c25cf4d4d5e07a71c21c4eed3f622823fcd667fc5bbbf38e",
+    "metrics.csv": "f5410a16e444b2d8b7b838a9f8d363e33d347bcd17f815617eebe95ffdfeda24",
+    "predictions.csv": "13aef76532aa08328cb32105748900aee6ff55f250810307fb243376fbebab5c",
+    "view_selection.csv": "e43d9ab29409b12345c623187a12c52f7ee500e37f92c078f81690ed8f705eb9"
+  },
+  "seed": 23,
+  "threshold": 0.5,
+  "training_originals": 648,
+  "training_sequences_per_epoch": 1296
+}

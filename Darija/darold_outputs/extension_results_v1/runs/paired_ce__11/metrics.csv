@@ -1,0 +1,9 @@
+model,condition,seed,corpus,script,n,macro_f1,fpr,fnr,balanced_error
+xlmr_extension,paired_ce,11,native,All,751,0.38138385502471167,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,native,Arabic,619,0.3955078125,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,native,Latin,132,0.30526315789473685,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,paired,All,816,0.3408723747980614,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,paired,Arabic,408,0.3408723747980614,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,paired,Latin,408,0.3408723747980614,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,external,All,195,0.336734693877551,0.0,1.0,0.5
+xlmr_extension,paired_ce,11,external,Arabic,195,0.336734693877551,0.0,1.0,0.5

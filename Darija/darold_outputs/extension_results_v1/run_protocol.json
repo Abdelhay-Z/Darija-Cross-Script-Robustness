@@ -1,0 +1,170 @@
+{
+  "device": "Tesla T4",
+  "files_sha256": {
+    "external.csv": "81fa0fd2c5b12b093cda4e01ea5610a736fb50e3703ba6288a94a8c9c51d4e90",
+    "integrity.json": "b064892e0dd1611369e9f771fb803ff029c5fa095155bb709bf88c155634b917",
+    "native.csv": "89c464c9419bcd9c1c10c6f82962e8c841052d51fdf48f4ce0f7d252710662a1",
+    "original_final_protocol.json": "3cded16d740f95dd7287a3ae8ae9cafada1597f13d89ca01f0d6556bde71091d",
+    "paired.csv": "6c2e04c8586387bd5eae1a1b4e99d5004928fca710d6584bd1c86f3883075aaa",
+    "planned_allocations.csv": "6e3ab6141a022bd36dd07e1227d6e6a142556aef19253ed2450e3ad7cd3418b1",
+    "selected_originals.csv": "41140fec32cfaea2bab6e6ca765b8634333bb879226e2f6e74eb65790791590a",
+    "split_manifest.csv": "08da99cf560c4ab54cced161a9f3561b652be3eeae66d331999c847b4d0b0736",
+    "training_pairs.csv": "753127f95c638d55a0f6f153dd7b0341743c399d81dfad185bdac1be2923eaa6",
+    "training_pool.csv": "6f11ea69a4ebe558a3998431d2a3a13fa53eef3478a4f0d845d6a17a33e138b1",
+    "validation.csv": "7bd888d3b1b91ee94cd17a8919af481d8951fb4936efa4d6b88a3271ed342b6d"
+  },
+  "protocol": {
+    "conditions": {
+      "half_fixed_ce": {
+        "exposure": 0.5,
+        "kl": 0.0,
+        "nce": 0.0,
+        "resample": false
+      },
+      "half_resampled_ce": {
+        "exposure": 0.5,
+        "kl": 0.0,
+        "nce": 0.0,
+        "resample": true
+      },
+      "paired_ce": {
+        "exposure": 1.0,
+        "kl": 0.0,
+        "nce": 0.0,
+        "resample": false
+      },
+      "paired_kl": {
+        "exposure": 1.0,
+        "kl": 0.5,
+        "nce": 0.0,
+        "resample": false
+      },
+      "paired_kl_nce": {
+        "exposure": 1.0,
+        "kl": 0.5,
+        "nce": 0.1,
+        "resample": false
+      },
+      "paired_nce": {
+        "exposure": 1.0,
+        "kl": 0.0,
+        "nce": 0.1,
+        "resample": false
+      },
+      "repeat_ce": {
+        "exposure": 0.0,
+        "kl": 0.0,
+        "nce": 0.0,
+        "resample": false
+      }
+    },
+    "contrasts": [
+      [
+        "repeat_ce",
+        "paired_ce"
+      ],
+      [
+        "repeat_ce",
+        "half_fixed_ce"
+      ],
+      [
+        "half_fixed_ce",
+        "half_resampled_ce"
+      ],
+      [
+        "half_resampled_ce",
+        "paired_ce"
+      ],
+      [
+        "paired_ce",
+        "paired_kl"
+      ],
+      [
+        "paired_ce",
+        "paired_nce"
+      ],
+      [
+        "paired_ce",
+        "paired_kl_nce"
+      ],
+      [
+        "paired_kl",
+        "paired_kl_nce"
+      ],
+      [
+        "paired_nce",
+        "paired_kl_nce"
+      ]
+    ],
+    "evaluation": {
+      "bootstrap_reps": 2000,
+      "bootstrap_seed": 2026,
+      "external": 195,
+      "external_scope": "Arabic script only",
+      "f1_margin_pp": 2.0,
+      "intervals": "conditional fitted models and fixed annotations; shared duplicate-group draws across arms and seeds",
+      "multiplicity": "Holm over all 63 reported contrast/endpoints; intervals and joint margin criteria remain nominal",
+      "native": 751,
+      "paired_pairs": 408,
+      "paired_texts": 816,
+      "threshold": "validation source labels; macro-F1 maximum on .05 to .95 by .01; nearest .5 then lower"
+    },
+    "exposure": {
+      "first_view": "original always",
+      "half_exposure_per_cell": 81,
+      "half_resampling": "new within-cell subset each epoch; same first-epoch subset as fixed control",
+      "meaning": "alternate-view exposure, not stochastic spellings or a new transliterator",
+      "quota": "equal exposure count within original script/source-label cells",
+      "second_view": "original or its one reviewed alternate"
+    },
+    "language": {
+      "tests": "final v3 human eligibility audits; gold labels unchanged",
+      "training_validation": "initial screening retained; not independently re-audited"
+    },
+    "nominal_epochs": 105,
+    "nominal_fits": 35,
+    "qualification": "exploratory extension; no claim of pristine or prospectively held-out tests",
+    "relation_to_v3": "refit every extension arm; no historical fit treated as a matched extension control",
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "status": "specified before additional fits; previously inspected test sets",
+    "training": {
+      "checkpoint": "FacebookAI/xlm-roberta-base",
+      "epochs": 3,
+      "fp16": true,
+      "gradient_clip": 1.0,
+      "learning_rate": 2e-05,
+      "max_length": 128,
+      "pairs_per_batch": 8,
+      "pooling_for_nce": "last-layer first-token state; standard XLM-R sequence classifier retained",
+      "projection_hidden": 256,
+      "projection_output": 128,
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+      "sequences_per_batch": 16,
+      "temperature": 0.07,
+      "weight_decay": 0.01
+    },
+    "validation_tuning": "no objective-weight or sampler-policy sweep; fixed coefficients",
+    "version": "supervised-extension-v1-2026-11-22"
+  },
+  "scripts_sha256": {
+    "check_overlap.py": "a9d06bdc05c33dd486996d63b17416480f0582ef8eea2a849aa96aec6d8429a9",
+    "extension_core.py": "74d864eae79a788775adfba4eabf04199763ee615ef7e37644118497a1f6202f",
+    "saved_prediction_diagnostics.py": "4a67384c23a45dfaa2e404e3d5af59c64a137a506460cbcdff48fe29f284cea1",
+    "summarize_extension.py": "77aa68c483f9d54438305b6a2fdcb5c54d97731b58a42c4f355d117fe3d96ed6",
+    "train_extension.py": "a95805dbfdd0e2bde220b22a190b73e3cc0c2a96bb63bed89e5aa78ab1a68623"
+  },
+  "versions": {
+    "huggingface_hub": "0.36.2",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1"
+  }
+}

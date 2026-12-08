@@ -1,0 +1,5 @@
+{
+  "checks": "tiny XLM-R forward/backward, all objective combinations, identical-logit KL, duplicate-group mask",
+  "status": "passed",
+  "torch": "2.14.1+cu130"
+}

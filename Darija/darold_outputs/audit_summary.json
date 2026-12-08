@@ -1,0 +1,20 @@
+{
+  "raw_file": "Moroccan_Darija_Offensive_Language_Detection_Dataset.csv",
+  "raw_sha256": "e8f8a1598ce18a83df98241abc05cb05dd70e1dc28765c8b13586de37d51135b",
+  "raw_rows": 20402,
+  "user_reported_raw_rows": 20402,
+  "empty_text_rows_removed": 0,
+  "conflicting_exact_duplicate_rows_removed": 665,
+  "same_label_exact_duplicate_rows_removed": 3559,
+  "retained_rows": 16178,
+  "duplicate_groups": 16028,
+  "groups_with_multiple_source_labels": 8,
+  "near_matches_crossing_partitions": 0,
+  "partition_counts": {
+    "train": 9712,
+    "dev": 2424,
+    "native_test": 1616,
+    "paired_test": 1613,
+    "pilot": 813
+  }
+}

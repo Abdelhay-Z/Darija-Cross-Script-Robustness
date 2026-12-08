@@ -1,0 +1,16 @@
+{
+  "condition": "paired_kl",
+  "config_sha256": "c9d78fbfd9f0c3ccab6c184915cb6075680cc3b6252fa9d31cc3f72d4c4e2b8a",
+  "data_sha256": "b064892e0dd1611369e9f771fb803ff029c5fa095155bb709bf88c155634b917",
+  "epochs": 3,
+  "files_sha256": {
+    "losses.csv": "a7d0f153ca5bed617f51e99dc7325251ef04b5bcf3f442276292733eaef88bab",
+    "metrics.csv": "c87d6f93dc45de880f196b08e756c18c92d50b0e24e06306973217f6eada9b14",
+    "predictions.csv": "e4a5055b52c3a8fcfae24221ec93be2be0dc9ce8d9cf5c4f688609b2d306601a",
+    "view_selection.csv": "4a12610a0e6f02c4cb4fecd194f65c689f0fc313f0491dc0670ec0707abb1e0b"
+  },
+  "seed": 53,
+  "threshold": 0.38,
+  "training_originals": 648,
+  "training_sequences_per_epoch": 1296
+}
